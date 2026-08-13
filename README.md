@@ -309,9 +309,9 @@ The notebook creates a comparison table containing:
 
 | Model | Silhouette Score | Davies-Bouldin Index |
 |---|---:|---:|
-| KMeans | Calculated in notebook | Calculated in notebook |
-| DBSCAN | Calculated in notebook | Calculated in notebook |
-| Agglomerative | Calculated in notebook | Calculated in notebook |
+| KMeans | 0.137087 | 2.250206 |
+| DBSCAN | -0.104601  | 2.135358 |
+| Agglomerative | 0.118513 | 1.977988 |
 
 The exact values depend on the dataset used when the notebook is executed.
 
